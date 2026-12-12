@@ -3,21 +3,21 @@
     {
       "id": "gusto",
       "name": "Gusto",
-      "tagline": "Provides growing businesses with everything to take care of their team",
+      "tagline": "Growing the small business economy with technology and heart",
       "amount": "YC Backed",
       "round": "Growth",
       "daysAgo": "Batch Winter 2012",
       "category": "fintech",
       "tags": [
         "B2B",
-        "Payroll"
+        "Finance"
       ],
       "investors": [
         "yc"
       ],
       "website": "https://gusto.com",
       "isHiring": true,
-      "teamSize": 2400
+      "teamSize": 3000
     },
     {
       "id": "amplitude",
@@ -590,5 +590,5 @@
       "teamSize": 300
     }
   ],
-  "updated": "2026-12-11T22:44:14.672962"
+  "updated": "2026-12-12T21:25:12.907290"
 }
