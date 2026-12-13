@@ -198,7 +198,7 @@
     {
       "id": "checkr",
       "name": "Checkr",
-      "tagline": "People infrastructure for the future of work",
+      "tagline": "The data platform to verify identity and credentials",
       "amount": "YC Backed",
       "round": "Growth",
       "daysAgo": "Batch Summer 2014",
@@ -590,5 +590,5 @@
       "teamSize": 300
     }
   ],
-  "updated": "2026-12-12T21:25:12.907290"
+  "updated": "2026-12-13T20:44:49.094278"
 }
